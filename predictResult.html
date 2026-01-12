@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Maitree:wght@200;300;400;500;600;700&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="predictResult.css" />
+    <title>Prediction Result</title>
+  </head>
+  <body>
+    <section class="container">
+      <div class="header">
+        <img src="./assets/icons/Group.png" />
+        <h2>HouseMind</h2>
+      </div>
+
+      <div class="property-details">
+        <div class="property-head">
+          <img
+            id="back"
+            src="./buyers page/icons/back-.png"
+            onclick="goBack()"
+          />
+          <h3>Prediction Result</h3>
+        </div>
+
+        <h2 id="propertyTitle">City and State</h2>
+        <div class="location">
+          <img src="./buyers page/icons/location-.png" />
+          <p id="location"></p>
+        </div>
+
+        <h4>Key Features</h4>
+        <div class="details-card">
+          <div class="detail-row">
+            <span class="label">Beds</span><span class="value" id="beds"></span>
+          </div>
+          <div class="detail-row">
+            <span class="label">Baths</span
+            ><span class="value" id="baths"></span>
+          </div>
+          <div class="detail-row">
+            <span class="label">Lot Size</span
+            ><span class="value" id="lot"></span>
+          </div>
+          <div class="detail-row">
+            <span class="label">House Size</span
+            ><span class="value" id="size"></span>
+          </div>
+          <div class="detail-row">
+            <span class="label">Zip Code</span
+            ><span class="value" id="zip"></span>
+          </div>
+        </div>
+
+        <h5 class="myh5">Price</h5>
+        <div class="price">
+          <p id="predictedPrice"></p>
+          <button class="buy">Buy</button>
+        </div>
+      </div>
+    </section>
+
+    <script src="predictResult.js">
+      // Load saved prediction and inputs from localStorage
+      const data = JSON.parse(localStorage.getItem("predictionData"));
+      if (data) {
+        document.getElementById("beds").innerText = data.bed;
+        document.getElementById("baths").innerText = data.bath;
+        document.getElementById("lot").innerText = data.acre_lot + " acres";
+        document.getElementById("size").innerText = data.house_size + " sqft";
+        document.getElementById("zip").innerText = data.zip_code;
+        document.getElementById("location").innerText = data.city + ", " + data.state;
+        document.getElementById("predictedPrice").innerText = "$" + data.predicted_price.toLocaleString();
+      }
+
+      function goBack() {
+        window.location.href = "predictform.html";
+      }
+    </script>
+  </body>
+</html>

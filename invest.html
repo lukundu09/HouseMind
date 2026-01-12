@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="invest.css" />
+    <!-- font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Maitree:wght@200;300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Maitree:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>HouseMind</title>
+  </head>
+  <body>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <!-- NAVBAR in center box -->
+      <div class="navbar">
+        <div class="logo">
+          <img src="./assets/icons/Group.png" alt="logo" />
+          <span class="logo-name">HouseMind</span>
+        </div>
+
+        <!-- Desktop Links -->
+        <div class="nav-links" id="navLinks">
+          <a href="#" id="home-page">Home</a>
+          <a href="#" id="buy-page">Buy</a>
+          <a href="#" class="active">Invest</a>
+          <a href="#" id="market-comparison">Market Comparison</a>
+        </div>
+
+        <!-- Desktop CTAs -->
+        <div class="cta" id="ctaBtns">
+          <button class="login" id="loginBtn">Login</button>
+          <button class="signup" id="signupBtn">Sign Up</button>
+        </div>
+
+        <!-- Hamburger Icon -->
+        <div class="hamburger" id="hamburger">☰</div>
+      </div>
+
+      <!-- Mobile Dropdown (hidden by default) -->
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#">Home</a>
+        <a href="#" id="buy-page">Buy</a>
+        <a href="#" style="color: #2563eb">Invest</a>
+        <a href="#">Market Comparison</a>
+        <button class="login">Login</button>
+        <button class="signup">Sign Up</button>
+      </div>
+
+      <!-- HERO CONTENT -->
+      <div class="hero-content">
+        <p>
+          Investing isn’t just about money, it’s about building a future you
+          believe in. At Housemind, we empower individuals and businesses to
+          take control of their financial journey with clarity, confidence and
+          purpose. We believe in transparency, innivation and long-term value,
+          because your goals deserves more than guesswork. Lets join hands
+          together and create wealth that lasts
+        </p>
+        <div class="hero-invest">
+          <img src="./buyers page/icons/home-.png" />
+          <p>Invest/ <span>Property</span></p>
+        </div>
+      </div>
+    </section>
+    <section class="body">
+      <div class="property-cards">
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./assets/images/i-image1-.png"
+            alt="Houston"
+          />
+          <div class="price">
+            <p>$210,000</p>
+            <p id="roi1">42.86% ROI</p>
+          </div>
+          <div class="card-info">
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Houston city, Texas</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>3 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+          <div id="opp1">
+            <p>Undervalued Opportunity</p>
+            <button class="view" id="view1">View</button>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./assets/images/i-image2-.png"
+            alt="Houston"
+          />
+          <div class="price">
+            <p>$300,000</p>
+            <p id="roi2">-3.37% ROI</p>
+          </div>
+          <div class="card-info">
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Palmbay city, Florida</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>3 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+          <div id="opp2">
+            <p>Market Priced</p>
+            <button class="view" id="view1">View</button>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./assets/images/i-image3-.png"
+            alt="Houston"
+          />
+          <div class="price">
+            <p>$385,000</p>
+            <p id="roi3">22.08% ROI</p>
+          </div>
+          <div class="card-info">
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Sacramento city, California</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>3 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>3 Bath</p>
+            </div>
+          </div>
+          <div id="opp3">
+            <p>Undervalued Opportunity</p>
+            <button class="view" id="view1">View</button>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./assets/images/i-image4-.png"
+            alt="Houston"
+          />
+          <div class="price">
+            <p>$165,000</p>
+            <p id="roi4">43.39% ROI</p>
+          </div>
+          <div class="card-info">
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Pensaxola, Florida</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>3 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+          <div id="opp4">
+            <p>Undervalued Opportunity</p>
+            <button class="view" id="view1">View</button>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./assets/images/i-image5-.png"
+            alt="Houston"
+          />
+          <div class="price">
+            <p>$534,999</p>
+            <p id="roi5">-22.72% ROI</p>
+          </div>
+          <div class="card-info">
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Cape Coral city, Florida</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>3 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+          <div id="opp5">
+            <p>Market Priced</p>
+            <button class="view" id="view1">View</button>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./assets/images/i-image6-.png"
+            alt="Houston"
+          />
+          <div class="price">
+            <p>$395,000</p>
+            <p id="roi6">6.30% ROI</p>
+          </div>
+          <div class="card-info">
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Phoenix city, Arizona</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>4 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+          <div id="opp6">
+            <p>Market Priced</p>
+            <button class="view" id="view1">View</button>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./assets/images/i-image7-.png"
+            alt="Houston"
+          />
+          <div class="price">
+            <p>$410,000</p>
+            <p id="roi7">62.68% ROI</p>
+          </div>
+          <div class="card-info">
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Scottsdale city, Arizona</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>2 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+          <div id="opp7">
+            <p>Undervalued Opportunity</p>
+            <button class="view" id="view1">View</button>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./assets/images/i-image8-.png"
+            alt="Houston"
+          />
+          <div class="price">
+            <p>$239,000</p>
+            <p id="roi8">-10.42% ROI</p>
+          </div>
+          <div class="card-info">
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Pittsburgh city, Pennsylvania</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>2 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+          <div id="opp8">
+            <p>Market Priced</p>
+            <button class="view" id="view1">View</button>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./assets/images/i-image9-.png"
+            alt="Houston"
+          />
+          <div class="price">
+            <p>$575,000</p>
+            <p id="roi9">-46.09% ROI</p>
+          </div>
+          <div class="card-info">
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Tucson city, Arizona</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>2 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+          <div id="opp9">
+            <p>Market Priced</p>
+            <button class="view" id="view1">View</button>
+          </div>
+        </div>
+      </div>
+<div class="get-investment">
+      <button id="get-investment" onclick="window.location.href='investform.html'">Get Investment</button>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Logo / Brand -->
+        <div class="footer-brand">
+          <h2>HouseMind</h2>
+        </div>
+
+        <!-- Footer Links -->
+        <div class="footer-links">
+          <div class="footer-column">
+            <h3>Company</h3>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Services</h3>
+            <a href="#">Buyers</a>
+            <a href="#">Sellers</a>
+            <a href="#">Investors</a>
+            <a href="#">Risk Assessment</a>
+            <a href="#">Property Compare</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>Copyright © 2025 HouseMind. All rights reserved</p>
+        <div class="social-icons">
+          <img src="./assets/icons/facebook.png" alt="facebook" />
+          <img src="./assets/icons/insta.png" alt="insta" />
+          <img src="./assets/icons/twitter.png" alt="twitter" />
+        </div>
+      </div>
+    </footer>
+    <script src="invest.js"></script>
+  </body>
+</html>

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Maitree:wght@200;300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Maitree:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>HouseMind</title>
+  </head>
+  <body>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <!-- NAVBAR in center box -->
+      <div class="navbar">
+        <div class="logo">
+          <img src="./assets/icons/Group.png" alt="logo" />
+          <span class="logo-name">HouseMind</span>
+        </div>
+
+        <!-- Desktop Links -->
+        <div class="nav-links" id="navLinks">
+          <a href="#" class="active">Home</a>
+          <a href="#" id="buy-page">Buy</a>
+          <a href="#" id="invest">Invest</a>
+          <a href="#" id="market-comparison">Market Comparison</a>
+        </div>
+
+        <!-- Desktop CTAs -->
+        <div class="cta" id="ctaBtns">
+          <button class="login" id="loginBtn">Login</button>
+          <button class="signup" id="signupBtn">Sign Up</button>
+        </div>
+
+        <!-- Hamburger Icon -->
+        <div class="hamburger" id="hamburger">☰</div>
+      </div>
+
+      <!-- Mobile Dropdown (hidden by default) -->
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#" style="color: #2563eb">Home</a>
+        <a href="#" id="buy-page">Buy</a>
+        <a href="#">Invest</a>
+        <a href="#">Market Comparison</a>
+        <button class="login">Login</button>
+        <button class="signup">Sign Up</button>
+      </div>
+
+      <!-- HERO CONTENT -->
+      <div class="hero-content">
+        <h1>More Than a Home, Build Your Future</h1>
+        <p>
+          Unlock your dream home, know the true worth of any property and
+          discover its growth potential in seconds
+        </p>
+        <button class="btn">Get Started</button>
+      </div>
+    </section>
+    <!-- End of HERO SECTION -->
+
+    <!-- PROPERTIES SECTION -->
+    <section class="properties">
+      <div class="section-header">
+        <h2>Your Complete Real Estate Experience</h2>
+        <p>
+          Unlocking Investment Opportunities and Simplifying Your Real Estate
+          Journey with <span style="color: #2563eb">HouseMind</span>
+        </p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <img
+            src="./assets/icons/buy.png"
+            alt="Buy Properties"
+            class="card-icon"
+          />
+          <h3>Buy Properties</h3>
+          <p>
+            Browse a wide range of properties and discover the perfect property
+            that reflects your unique style & needs
+          </p>
+          <a href="#">Learn More →</a>
+        </div>
+
+        <div class="card">
+          <img
+            src="./assets/icons/sell.jpg"
+            alt="Sell Properties"
+            class="card-icon"
+          />
+          <h3>Sell Properties</h3>
+          <p>
+            Our expertise ensures you get the best value your property deserves.
+            Sell your property seamlessly & efficiently
+          </p>
+          <a href="#">Learn More →</a>
+        </div>
+
+        <div class="card">
+          <img
+            src="./assets/icons/invest.jpg"
+            alt="Invest in Properties"
+            class="card-icon"
+          />
+          <h3>Invest in Properties</h3>
+          <p>
+            Review in-depth property insights and make secure investments with
+            ease
+          </p>
+          <a href="#">Learn More →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR LISTINGS SECTION -->
+    <section class="listings">
+      <div class="section-header">
+        <h2>Popular Listings</h2>
+        <p>
+          Explore latest and featured properties for sale, buying and investing
+        </p>
+      </div>
+
+      <div class="listings-grid">
+        <!-- Card 1 -->
+        <div class="listing-card">
+          <img src="./assets/images/house1.jpg" alt="The Oakridge Villa" />
+          <div class="listing-info">
+            <h3>$335,000</h3>
+            <p class="name">The Oakridge Villa</p>
+            <div class="location">
+              <img
+                class="location-icon"
+                src="./assets/icons/location.png"
+                alt="location icon"
+              />
+              <p>Sacramento, California</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="listing-card">
+          <img src="./assets/images/house2.jpg" alt="DuneHaven Residences" />
+          <div class="listing-info">
+            <h3>$615,000</h3>
+            <p class="name">DuneHaven Residences</p>
+            <div class="location">
+              <img
+                class="location-icon"
+                src="./assets/icons/location.png"
+                alt="location icon"
+              />
+              <p>San Diego, California</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="listing-card">
+          <img src="./assets/images/house3.jpg" alt="Bluebell Heights" />
+          <div class="listing-info">
+            <h3>$365,000</h3>
+            <p class="name">Bluebell Heights</p>
+            <div class="location">
+              <img
+                class="location-icon"
+                src="./assets/icons/location.png"
+                alt="location icon"
+              />
+              <p>Tucson, Arizona</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="listing-card">
+          <img src="./assets/images/house4.jpg" alt="Cedar Grove Estate" />
+          <div class="listing-info">
+            <h3>$250,000</h3>
+            <p class="name">Cedar Grove Estate</p>
+            <div class="location">
+              <img
+                class="location-icon"
+                src="./assets/icons/location.png"
+                alt="location icon"
+              />
+              <p>Philadelphia, Pennsylvania</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="listing-card">
+          <img src="./assets/images/house5.jpg" alt="Hillside Haven" />
+          <div class="listing-info">
+            <h3>$535,000</h3>
+            <p class="name">Hillside Haven</p>
+            <div class="location">
+              <img
+                class="location-icon"
+                src="./assets/icons/location.png"
+                alt="location icon"
+              />
+              <p>Dallas, Texas</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="listing-card">
+          <img src="./assets/images/house6.jpg" alt="Palmstone Residences" />
+          <div class="listing-info">
+            <h3>$315,000</h3>
+            <p class="name">Palmstone Residences</p>
+            <div class="location">
+              <img
+                class="location-icon"
+                src="./assets/icons/location.png"
+                alt="location icon"
+              />
+              <p>Palm Bay, Florida</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+      <div class="features-header">
+        <h2>Discover Our Key Features</h2>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature Card -->
+        <div class="feature-card">
+          <img src="./assets/icons/ai.png" alt="ai" />
+          <h3>AI Powered Valuations</h3>
+          <p>
+            Instantly know if a property is fairly priced with AI-driven data.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <img src="./assets/icons/market.png" alt="market" />
+          <h3>Market Comparison</h3>
+          <p>Compare properties side by side with real-time data.</p>
+        </div>
+
+        <div class="feature-card">
+          <img src="./assets/icons/risk.png" alt="risk" />
+          <h3>Risk Assessment</h3>
+          <p>
+            Identify potential risks in property value, location and market
+            trends.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <img src="./assets/icons/invest.png" alt="invest" />
+          <h3>Investor Insights</h3>
+          <p>Discover ROI, rental yields, and future opportunities.</p>
+        </div>
+
+        <div class="feature-card">
+          <img src="./assets/icons/neigbor.png" alt="neigbor" />
+          <h3>Neighborhood Analytics</h3>
+          <p>
+            Explore safety, growth potential and lifestyle scores in different
+            areas.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <img src="./assets/icons/price.png" alt="price" />
+          <h3>Price Forecasts</h3>
+          <p>
+            Predict how property values may change over time with AI-driven
+            projections.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section">
+      <div class="faq-container">
+        <!-- Left Image -->
+        <div class="faq-image">
+          <img src="./assets/images/faq.png" alt="FAQ Image" />
+        </div>
+
+        <!-- Right FAQ -->
+        <div class="faq-content">
+          <h2>General FAQs</h2>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Does HouseMind provide after-sales services?
+              <span class="arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, HouseMind provides continuous support to help you track and
+                maximize your property value even after purchase.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Does HouseMind offer agent services?
+              <span class="arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                No, HouseMind does not make use of agents, but we help our users
+                get the best worth of their properties through AI-powered
+                valuations.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              How long will it take to sell my house?
+              <span class="arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                On average, the process varies based on location and market
+                demand, but HouseMind’s AI gives you realistic expectations
+                upfront.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              How long does it take to complete a purchase?
+              <span class="arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Most purchases are completed within weeks, depending on legal
+                and financial processes. Our platform streamlines and simplifies
+                these steps.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="cta-overlay"></div>
+      <div class="cta-content">
+        <h2>Stay Updated on Latest Property</h2>
+        <p>Never miss out on new property updates</p>
+        <form class="cta-form">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Logo / Brand -->
+        <div class="footer-brand">
+          <h2>HouseMind</h2>
+        </div>
+
+        <!-- Footer Links -->
+        <div class="footer-links">
+          <div class="footer-column">
+            <h3>Company</h3>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Services</h3>
+            <a href="#">Buyers</a>
+            <a href="#">Sellers</a>
+            <a href="#">Investors</a>
+            <a href="#">Risk Assessment</a>
+            <a href="#">Property Compare</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>Copyright © 2025 HouseMind. All rights reserved</p>
+        <div class="social-icons">
+          <img src="./assets/icons/facebook.png" alt="facebook" />
+          <img src="./assets/icons/insta.png" alt="insta" />
+          <img src="./assets/icons/twitter.png" alt="twitter" />
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

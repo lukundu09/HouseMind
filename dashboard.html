@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HouseMind - Market Comparison</title>
+  <link rel="stylesheet" href="dashboard.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- BACK BUTTON -->
+  <div class="back-btn-container">
+    <button class="back-btn" onclick="window.location.href='index.html'" aria-label="Back to Home" style="display: flex; align-items: center; justify-content: center; font-size: 22px; width: 44px; height: 44px; padding: 0;">
+      <span style="font-weight: bold; font-size: 28px;">&lt;</span>
+    </button>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div class="dashboard-container">
+    <div class="dashboard-header">
+      <h1>Market Comparison Dashboard</h1>
+      <p>Analyze real estate markets across different states with powerful insights</p>
+    </div>
+
+    <!-- Filter + Cards -->
+    <div class="dashboard-content">
+      <div class="filter-panel">
+        <h2>Filter by State</h2>
+        <select class="state-select" id="stateSelect">
+          <option value="Texas">Texas</option>
+          <option value="California">California</option>
+          <option value="Arizona">Arizona</option>
+          <option value="Pennsylvania">Pennsylvania</option>
+          <option value="Florida">Florida</option>
+        </select>
+        <button class="apply-btn" id="applyFilter">Apply Filter</button>
+      </div>
+
+      <!-- Cards Section -->
+      <div class="cards-section">
+        <div class="card"><h3>Total Houses</h3><p id="cardTotalHouses">--</p></div>
+        <div class="card"><h3>Highest Price</h3><p id="cardHighPrice">--</p></div>
+        <div class="card"><h3>Lowest Price</h3><p id="cardLowPrice">--</p></div>
+        <div class="card"><h3>Top ROI</h3><p id="cardHighROI">--</p></div>
+      </div>
+    </div>
+
+    <!-- Charts -->
+    <div class="charts-grid">
+      <div class="chart-container full-width">
+        <h3>Average Price per City ($)</h3>
+        <canvas id="priceChart"></canvas>
+      </div>
+
+      <div class="chart-container">
+        <h3>Average ROI per City (%)</h3>
+        <canvas id="roiChart"></canvas>
+      </div>
+
+      <div class="chart-container">
+        <h3>Investment Label Distribution</h3>
+        <canvas id="investmentChart"></canvas>
+      </div>
+
+      <div class="chart-container full-width">
+        <h3>Market Tier Distribution</h3>
+        <div class="market-tier-legend">
+          <div><span class="legend-label">Affordable Entry:</span> <span class="legend-range">35k - 278k</span></div>
+          <div><span class="legend-label">Core Market:</span> <span class="legend-range">279k - 426k</span></div>
+          <div><span class="legend-label">Premium Living:</span> <span class="legend-range">427k - 612k</span></div>
+          <div><span class="legend-label">Luxury Estates:</span> <span class="legend-range">613k - 922k</span></div>
+        </div>
+        <canvas id="marketTierChart"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

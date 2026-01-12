@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="buy.css" />
+    <!-- font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Maitree:wght@200;300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Maitree:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Buyers Page</title>
+  </head>
+  <body>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <!-- NAVBAR in center box -->
+      <div class="navbar">
+        <div class="logo">
+          <img src="./assets/icons/Group.png" alt="logo" />
+          <span class="logo-name">HouseMind</span>
+        </div>
+
+        <!-- Desktop Links -->
+        <div class="nav-links" id="navLinks">
+          <a href="#" id="home-page">Home</a>
+          <a href="#" class="active">Buy</a>
+          <a href="#" id="invest">Invest</a>
+          <a href="#" id="market-comparison">Market Comparison</a>
+        </div>
+
+        <!-- Desktop CTAs -->
+        <div class="cta" id="ctaBtns">
+          <button class="login" id="loginBtn">Login</button>
+          <button class="signup" id="signupBtn">Sign Up</button>
+        </div>
+
+        <!-- Hamburger Icon -->
+        <div class="hamburger" id="hamburger">☰</div>
+      </div>
+
+      <!-- Mobile Dropdown (hidden by default) -->
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#" id="home-page">Home</a>
+        <a href="#" style="color: #2563eb">Buy</a>
+        <a href="#">Invest</a>
+        <a href="#">Market Comparison</a>
+        <button class="login">Login</button>
+        <button class="signup">Sign Up</button>
+      </div>
+
+      <!-- HERO CONTENT -->
+      <div class="hero-content">
+        <div class="home-property">
+          <img src="./buyers page/icons/home-.png" />
+          <p>Home/ <span>Property</span></p>
+        </div>
+        <h1>Find Your Dream Home</h1>
+        <p>
+          From waterfront residences to skyline apartments, explore properties
+          that match your lifestyle and goals.
+        </p>
+      </div>
+    </section>
+    <!-- <PROPERTIES SECTION> -->
+    <section class="properties-listing">
+      <h2>Explore Properties</h2>
+      <p>Explore latest and featured properties</p>
+      <div class="property-cards">
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_1.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$565,000</p>
+            <button class="view" id="view1">View</button>
+          </div>
+          <div class="card-info">
+            <h3>DuneHaven Residences</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Temecula, California</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>4 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>3 Bath</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_2.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$724,900</p>
+            <button class="view" id="view2">View</button>
+          </div>
+          <div class="card-info">
+            <h3>The Oakridge Villa</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Corona, California</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>3 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>3 Bath</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_3.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$459,500</p>
+            <button class="view" id="view3">View</button>
+          </div>
+          <div class="card-info">
+            <h3>Cedar Grove Estate</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Roseville, California</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>4 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>3 Bath</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_4.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$289,000</p>
+            <button class="view">View</button>
+          </div>
+          <div class="card-info">
+            <h3>Silverwood Manor</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Tucson, Arizona</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>3 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+        </div>
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_5.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$525,000</p>
+            <button class="view">View</button>
+          </div>
+          <div class="card-info">
+            <h3>The Bluebell Heights</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Tempe, Arizona</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>3 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+        </div>
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_6.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$499,000</p>
+            <button class="view">View</button>
+          </div>
+          <div class="card-info">
+            <h3>Harmony Heights</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Mesa, Arizona</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>4 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>3 Bath</p>
+            </div>
+          </div>
+        </div>
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_7.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$395,000</p>
+            <button class="view">View</button>
+          </div>
+          <div class="card-info">
+            <h3>Palmstone Residences</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>PortSaint, Florida</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>3 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+        </div>
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_8.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$799,000</p>
+            <button class="view">View</button>
+          </div>
+          <div class="card-info">
+            <h3>Hillside Haven</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>CopeCoral, Florida</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>3 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+        </div>
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_9.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$115,000</p>
+            <button class="view">View</button>
+          </div>
+          <div class="card-info">
+            <h3>Stonebrook Manor</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Killeen, Texas</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>2 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>1 Bath</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_10.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$499,900</p>
+            <button class="view">View</button>
+          </div>
+          <div class="card-info">
+            <h3>Lakeside Haven</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>San Antonio, Texas</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>4 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>3 Bath</p>
+            </div>
+          </div>
+        </div>
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_11.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$330,000</p>
+            <button class="view">View</button>
+          </div>
+          <div class="card-info">
+            <h3>Parkview Lofts</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Pittsburgh, Pennsylvania</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>4 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>4 Bath</p>
+            </div>
+          </div>
+        </div>
+        <div class="property-card">
+          <img
+            class="image-card"
+            src="./buyers page/images/image_12.png"
+            alt="DuneHaven"
+          />
+          <div class="price">
+            <p>$279,900</p>
+            <button class="view">View</button>
+          </div>
+          <div class="card-info">
+            <h3>Maplewood Villa</h3>
+            <div class="location">
+              <img src="./buyers page/icons/location-.png" />
+              <p>Pittsburgh, Pennsylvania</p>
+            </div>
+            <div class="house-info">
+              <img src="./buyers page/icons/beds-.png" />
+              <p>3 Beds</p>
+              <img src="./buyers page/icons/bath-.png" />
+              <p>2 Bath</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="get-valuation">
+      <button>Get Property Valuation</button>
+    </div>
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Logo / Brand -->
+        <div class="footer-brand">
+          <h2>HouseMind</h2>
+        </div>
+
+        <!-- Footer Links -->
+        <div class="footer-links">
+          <div class="footer-column">
+            <h3>Company</h3>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Services</h3>
+            <a href="#">Buyers</a>
+            <a href="#">Sellers</a>
+            <a href="#">Investors</a>
+            <a href="#">Risk Assessment</a>
+            <a href="#">Property Compare</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>Copyright © 2025 HouseMind. All rights reserved</p>
+        <div class="social-icons">
+          <img src="./assets/icons/facebook.png" alt="facebook" />
+          <img src="./assets/icons/insta.png" alt="insta" />
+          <img src="./assets/icons/twitter.png" alt="twitter" />
+        </div>
+      </div>
+    </footer>
+    <script src="buy.js"></script>
+  </body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HouseMind - Predict Price</title>
+  <link rel="stylesheet" href="predictform.css">
+</head>
+<body>
+  <section class="form-container">
+    <h2>HouseMind Property Valuation</h2>
+    <form id="predictionForm">
+      <label>Beds:</label>
+      <input type="number" name="bed" required />
+
+      <label>Baths:</label>
+      <input type="number" name="bath" required />
+
+      <label>Acre Lot:</label>
+      <input type="number" step="0.01" name="acre_lot" required />
+
+     <!-- ...existing code... -->
+      <label>State:</label>
+      <select name="state" id="stateSelect" required>
+        <option value="">Select State</option>
+        <option value="Texas">Texas</option>
+        <option value="Florida">Florida</option>
+        <option value="Arizona">Arizona</option>
+        <option value="California">California</option>
+        <option value="Pennsylvania">Pennsylvania</option>
+      </select>
+
+      <label>City:</label>
+      <select name="city" id="citySelect" required>
+        <option value="">Select City</option>
+      </select>
+
+      <label>Zip Code:</label>
+      <input type="number" name="zip_code" required />
+
+      <label>House Size (sqft):</label>
+      <input type="number" name="house_size" required />
+
+      <button type="submit">Predict Price</button>
+    </form>
+  </section>
+
+  <script>
+    const stateCityData = {
+      'Texas': ['Conroe', 'Cypress', 'Houston', 'Spring', 'Pearland', 'El Paso', 'Dallas', 'Fort Worth', 'Richmond', 'Arlington', 'Austin', 'San Antonio', 'Garland', 'Katy', 'Humble', 'Killeen', 'Plano', 'Corpus Christi', 'Baytown', 'Abilene'],
+      'Florida': ['Palm Bay', 'Jacksonville', 'Cape Coral', 'Pensacola', 'Davenport', 'Orlando', 'Tampa', 'Melbourne', 'Kissimmee', 'Miami', 'Lakeland', 'Port Saint Lucie', 'Springhill', 'Saint Petersburg', 'Port Charlotte', 'North Port', 'Riverview', 'Fort Myers', 'Lehigh Acres', 'Ocala'],
+      'Arizona': ['Peoria', 'Scottsdale', 'Phoenix', 'Glendale', 'Mesa', 'Tucson', 'Green Valley', 'Bullhead City', 'Tempe', 'Chandler', 'Yuma', 'Surprise', 'Gilbert', 'Goodyear', 'Buckeye', 'Casa Grande', 'Lake Havasu City', 'Sun City', 'Maricopa', 'San Tan Valley'],
+      'California': ['Sacramento', 'Long Beach', 'Temecula', 'San Diego', 'Elk Grove', 'Moreno Valley', 'Bakersfield', 'San Bernardino', 'Corona', 'Oakland', 'Stockton', 'Fontana', 'Victorville', 'Los Angeles', 'Fresno', 'Menifee', 'Murrieta', 'Modesto', 'Roseville', 'Riverside'],
+      'Pennsylvania': ['State College', 'Reading', 'Erie', 'Drexel Hill', 'Philadelphia', 'Pittsburgh', 'Lancaster', 'Coatesville', 'Upper Darby', 'York', 'Harrisburg', 'Scranton', 'Wilkes Barre', 'Norristown', 'Hanover', 'Levittown', 'Tobyhanna', 'West Chester', 'Pottstown', 'Lebanon']
+    };
+
+    document.getElementById('stateSelect').addEventListener('change', function() {
+      const state = this.value;
+      const citySelect = document.getElementById('citySelect');
+      citySelect.innerHTML = '<option value="">Select City</option>';
+      if (stateCityData[state]) {
+        stateCityData[state].forEach(city => {
+          const option = document.createElement('option');
+          option.value = city;
+          option.textContent = city;
+          citySelect.appendChild(option);
+        });
+      }
+    });
+  </script>
+  <script src="predictResult.js"></script>
+</body>
+</html>
+</html>
